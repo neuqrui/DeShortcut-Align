@@ -1,21 +1,30 @@
-<h1 align="center">
-  <img src="assets/deshortcut-align-icon.png" alt="" width="120" align="absmiddle">
-  <img src="assets/title.png" alt="DeShortcut-Align" height="92" align="absmiddle">
-</h1>
+<div align="center">
+  <p>
+    <img src="assets/deshortcut-align-icon.png" width="92" align="absmiddle" alt="DeShortcut-Align mascot">
+    <img src="assets/title.png" width="440" align="absmiddle" alt="DeShortcut-Align">
+  </p>
 
-<p align="center"><b>Decoupling Spurious Shortcuts for Robust Safety Alignment in Large Reasoning Models</b></p>
+  <p>
+    <strong>Decoupling Spurious Shortcuts for Robust Safety Alignment</strong><br>
+    <strong>in Large Reasoning Models</strong>
+  </p>
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2609.34896"><img src="https://img.shields.io/badge/arXiv-2609.34896-b31b1b.svg" alt="arXiv"></a>
-  &nbsp;
-  <a href="https://arxiv.org/pdf/2609.34896"><img src="https://img.shields.io/badge/PDF-Paper-green.svg" alt="PDF"></a>
-</p>
+  <p>
+    <strong>Qirui Liu</strong><sup>1</sup>, Yichen Sun<sup>1</sup>, Yan Wang<sup>2</sup>, Zhixuan Chu<sup>1,†</sup>,<br>
+    Linbo Jiang, Jianan Lin<sup>3</sup>, Kui Ren<sup>1</sup><br>
+    <sup>1</sup> The State Key Laboratory of Blockchain and Data Security, Zhejiang University<br>
+    <sup>2</sup> Ant Group &nbsp;&nbsp; <sup>3</sup> Chongqing Ant Consumer Finance Co., Ltd<br>
+    <small>† Corresponding author: <a href="mailto:zhixuanchu@zju.edu.cn">zhixuanchu@zju.edu.cn</a></small>
+  </p>
 
-<p align="center">
-  <a href="https://arxiv.org/abs/2609.34896">📄 Paper</a>
-  &nbsp;&middot;&nbsp;
-  <a href="#training">💻 Code</a>
-</p>
+  <p>
+    <a href="https://neuqrui.github.io/DeShortcut-Align-page/"><img src="https://img.shields.io/badge/Project-Page-5e83c7?logo=googlechrome&amp;logoColor=white" alt="Project Page" height="23"></a>
+    <a href="https://arxiv.org/abs/2609.34896"><img src="https://img.shields.io/badge/Paper-Read-b31b1b?logo=arxiv&amp;logoColor=white" alt="Paper" height="23"></a>
+    <a href="https://github.com/neuqrui/DeShortcut-Align"><img src="https://img.shields.io/badge/Code-GitHub-383743?logo=github&amp;logoColor=white" alt="Code" height="23"></a>
+    <a href="https://github.com/neuqrui/DeShortcut-Align/tree/main/datasets"><img src="https://img.shields.io/badge/Data-Datasets-2a9d8f?logo=github&amp;logoColor=white" alt="Datasets" height="23"></a>
+    <a href="https://neuqrui.github.io/DeShortcut-Align-page/#dynamics"><img src="https://img.shields.io/badge/Training-Curves-8967b6" alt="Training Curves" height="23"></a>
+  </p>
+</div>
 
 Safety alignment of large reasoning models via SFT and RL can make refusal look near-perfect on most harmful queries. We find that this behavior often comes from **shortcut learning** during alignment rather than robust, intent-sensitive safety evaluation. Empirically, two dominant shortcuts drive refusal: a **formatting shortcut** and a **lexical shortcut**. We propose **DeShortcut-Align**, a shortcut-decoupling framework that reduces reliance on both cues during training, so safety alignment becomes more robust and the policy can keep learning instead of collapsing onto superficial heuristics.
 
