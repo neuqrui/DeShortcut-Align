@@ -1,7 +1,7 @@
 <div align="center">
   <p>
     <img src="assets/deshortcut-align-icon.png" width="92" align="absmiddle" alt="DeShortcut-Align mascot">
-    <img src="assets/title.png" width="440" align="absmiddle" alt="DeShortcut-Align">
+    <img src="assets/wordmark.svg" width="440" align="absmiddle" alt="DeShortcut-Align">
   </p>
 
   <p>
