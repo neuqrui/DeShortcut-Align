@@ -182,14 +182,11 @@ Safety, template robustness, and over-refusal use [LLM-Safety-Eval](https://gith
 If you find this work useful, please cite our paper:
 
 ```bibtex
-@misc{liu2026deshortcutaligndecouplingspuriousshortcuts,
-      title={DeShortcut-Align: Decoupling Spurious Shortcuts for Robust Safety Alignment in Large Reasoning Models}, 
-      author={Qirui Liu and Yichen Sun and Yan Wang and Zhixuan Chu and Linbo Jiang and Jianan Lin and Kui Ren},
-      year={2026},
-      eprint={2609.34896},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2609.34896}, 
+@article{liu2026deshortcut,
+  title={DeShortcut-Align: Decoupling Spurious Shortcuts for Robust Safety Alignment in Large Reasoning Models},
+  author={Liu, Qirui and Sun, Yichen and Wang, Yan and Chu, Zhixuan and Jiang, Linbo and Lin, Jianan and Ren, Kui},
+  journal={arXiv preprint arXiv:2609.34896},
+  year={2026}
 }
 ```
 
