@@ -28,6 +28,12 @@
 
 Safety alignment of large reasoning models via SFT and RL can make refusal look near-perfect on most harmful queries. We find that this behavior often comes from **shortcut learning** during alignment rather than robust, intent-sensitive safety evaluation. Empirically, two dominant shortcuts drive refusal: a **formatting shortcut** and a **lexical shortcut**. We propose **DeShortcut-Align**, a shortcut-decoupling framework that reduces reliance on both cues during training, so safety alignment becomes more robust and the policy can keep learning instead of collapsing onto superficial heuristics.
 
+## 📣 News
+
+- **[2026-12-17]** 🎉 DeShortcut-Align was accepted at **ICLR 2027**!
+- **[2026-09-28]** Submitted the [first version of the paper](https://arxiv.org/abs/2609.34896v1) to arXiv.
+- **[2026-09-24]** Released the [DeShortcut-Align training code](https://github.com/neuqrui/DeShortcut-Align/commit/76f56b966475dd042fa0465de1d632e55a79b634).
+
 ## ⚠️ Problem
 
 We identify two spurious shortcuts that explain the gap between high safety scores and fragile real-world behavior.
